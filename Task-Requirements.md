@@ -1,3 +1,7 @@
+
+***
+
+
 # Task C.1 Requirements
 
 1. Watch the tutorial YouTube video to learn about v0.1: https://www.youtube.com/watch?v=PuZY9q-aKLw
@@ -15,7 +19,12 @@ Note that both v0.1 and P1 can share the same virtual environment as they use th
 
 7. Upload your Task 1 Report (as a PDF file) to the project Wiki before the deadline and email your project leader to notify that it is ready for viewing and feedback. 
 
-**Your Task 1 Report will contain the following details: **
+### Your Task 1 Report will contain the following details:
 * Summaries of your attempt to setup your environment, including details of your requirements file.   
 * Summaries of your attempts to test the provided code bases (v0.1 and P1) with screenshots. 
 * Summary of your understanding of the initial code base v0.1.
+
+***
+
+# Task C.2 Requirements
+
