@@ -84,3 +84,24 @@ While structurally quite similar to KQML, it introduces stricter classifications
 
 )
 
+### 3. Agent Interactions
+To prevent chaotic or irrational exchanges, multi-agent systems rely on IPs (Interaction Protocols)
+
+Interaction Protocols act as the formal behavioral rules of procedure for an ongoing conversation. They explicitly specify:
+* The permissible agent ROLES allowed to participate in the specific interaction
+* The exact SEQUENCE of message exchanges permitted between those defined agent roles
+* The logical CONSTRAINTS placed on the content of the messages being exchanged at any given stage of the conversation
+
+**CNP (Contract Net Protocol)**
+This structures the interaction into 5 distinct pages:
+
+* **Recognition**: An individual agent (which will become the "Manager" or "Task Owner") recognizes internally that it has a problem it cannot or prefers not to solve in isolation. This structural bottleneck typically happens because the agent fundamentally lacks the standalone capability or local data to solve the problem or it would prefer to delegate the task to optimize overall solution quality, satisfy strict deadline constraints or bypass local resource limits
+
+* **Announcement**: The task-owning agent packages the problem and broadcasts a formal TASK ANNOUNCEMENT across the network to other agents. To allow receiving agents to evaluate the job properly, this announcement must explicitly encode a clear. structured description of the task, any operational constraints and essential meta-task parameters (like strict time window stating)
+
+* **Bidding**: Upon receiving the broadcasted announcement, surrounding agents evaluate the parameters to decide whether they want to submit a formal TENDER (bid) for the task. Their internal decision-making process weighs several key factors like the capability of expediting the task, the ability to meet the relevant quality constraints and deadline milestones and the internal price margins or resource costs to perform the action
+
+* **Awarding and Expediting**: The manager agent collects all incoming tenders, evaluates them against its own utility metrics and decides which contractor agent to award the job to. The outcome of this evaluation is immediately communicated directly to the winning agent as a contract reward. Crucially, the losing agents are also formally notified of their rejection so they can free up their resources. The successful contractor agent then officially expedites the task
+
+* **Sub-Contracting (The Recursive Layer)**: The presentation notes that the process does not necessarily stop at a single tier. As the successful contractor agent attempts to expedite the macro-task, it may discover that it needs to break down the problem down further. This realization can trigger a recursive layer of new manager-contractor relationships, where the contractor spins out its own CNP to sub-contract sub-tasks to other agents in the network
+
