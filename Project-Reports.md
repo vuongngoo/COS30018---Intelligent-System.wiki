@@ -26,3 +26,8 @@ https://docs.google.com/document/d/1Z_fUj__VI9koDoeBgnYCHPgjy4Hk4iFHu8kdDoxgVvo/
 
 
 ***
+
+**The Requirements for each phase are also included, please access the Requirements sub-tab of each Report to see the detail**
+
+
+***
