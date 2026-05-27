@@ -105,3 +105,20 @@ This structures the interaction into 5 distinct pages:
 
 * **Sub-Contracting (The Recursive Layer)**: The presentation notes that the process does not necessarily stop at a single tier. As the successful contractor agent attempts to expedite the macro-task, it may discover that it needs to break down the problem down further. This realization can trigger a recursive layer of new manager-contractor relationships, where the contractor spins out its own CNP to sub-contract sub-tasks to other agents in the network
 
+*Methodologies for Designing IP*
+
+*The Top-Down Approach*
+
+* Mechanism: IP specifications are explicitly defined, standardized and made publicly available to developers
+* Implementation: The agent designer looks at these public specifications and hard-codes or configures their agent to explicitly play a specific role within that rigid protocol framework
+* Primary Benefit: It guarantees that completely separate, heterogeneous agents can immediately engage in highly meaningful, predictable conversations out-of-the-box, purely by following the pre-defined IP ruleset
+
+*The Bottom-Up Approach*
+
+* Mechanism: The agent designer completely avoids pre-defining or hard-coding conversational sequences. Instead, they focus on making the individual agents highly intelligent and deeply "aware" of the formal semantic meanings of the messages, as well as their own internal goals, beliefs and mental attitudes
+* Implementation: The agents rely on their internal AI planning processes. As they autonomously choose actions to satisfy their goals, formal interaction protocols arise spontaneously from the collective choices and logical interplay of the agents' distinct behaviors
+
+*Standard FIPA (Foundation for Intelligent Physical Agents) IPs*
+
+* FIPA Request IP: A clean, foundational sequence allowing 1 agent to explicitly request another to perform a certain action. The protocol diagrams show a structured sequence: the Initiator sends a REQUEST, the Participant must respond by either executing a REFUSE or an AGREE. If it agrees, it subsequently follows up with a FAILURE, an INFORM-DONE or an INFORM-RESULT message string
+
