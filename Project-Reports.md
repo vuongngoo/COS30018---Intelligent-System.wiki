@@ -10,19 +10,19 @@ https://docs.google.com/document/d/1Z_fUj__VI9koDoeBgnYCHPgjy4Hk4iFHu8kdDoxgVvo/
 
 **Project Reports included:**
 
-1. Task C.1: Project Environment Setup
+1. Task C.1: Setup
 
-2. Task C.2: Data Loading and Processing
+2. Task C.2: Data Processing 1
 
-3. Task C.3: Data Visualisation
+3. Task C.3: Data Processing 2
 
-4. Task C.4: Basic Deep Learning Models
+4. Task C.4: Machine Learning 1
 
-5. Task C.5: Advanced Prediction Models
+5. Task C.5: Machine Learning 2
 
-6. Task C.6: Ensemble Machine Learning
+6. Task C.6: Machine Learning 3
 
-7. Task C.7: Project Extension / Advanced Feature Development
+7. Task C.7: Extension
 
 
 ***
